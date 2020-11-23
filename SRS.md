@@ -174,6 +174,7 @@ As a user, I need to be able to translate any text into my native language. So t
 **Confirmation**
 	
 **Acceptance Criterion 1 (Success):**
+
 Given that the text is extracted successfully. When the user wants to translate any text. Then ensure the text is translated correctly.
 
 **Acceptance Criterion 2 (Failure):**
@@ -197,6 +198,7 @@ Given that the text is translated correctly. When the user wants to check the gr
 
 
 **Acceptance Criterion 2 (Failure)**:
+
 Given that the text is grammatically incorrect. When the user wants to check the grammar and spelling. Then ensure to suggest a grammatically correct form of the text.
 
 ## Feature #5 Save the original(extracted) and translated text
