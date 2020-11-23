@@ -131,7 +131,7 @@ So that I can read the text from my phone.
 
 **Confirmation**
 
-Acceptance Criterion 1 (Success):
+**Acceptance Criterion 1 (Success):**
 
 Given that the user allowed permission to access the phone’s camera When the user requests to extract text from any image.
 Then ensure the text is extracted and displayed on the phone’s display. 
