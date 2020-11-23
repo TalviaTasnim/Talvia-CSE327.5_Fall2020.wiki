@@ -129,7 +129,8 @@ There are some constraints or disadvantages in the case of using an US/TC. Such 
 As a user, I want to extract text from any image containing text,
 So that I can read the text from my phone.
 
-**Confirmation**-
+**Confirmation**
+
 Acceptance Criterion 1 (Success):
 Given that the user allowed permission to access the phone’s camera When the user requests to extract text from any image.
 Then ensure the text is extracted and displayed on the phone’s display. 
@@ -150,7 +151,8 @@ Then ensure the “no text found” message is displayed.
 **Card**-
 As a user, I want to identify the language of the text. So that I can know which language the text belongs to.
 
-**Confirmation**- 
+**Confirmation**
+
 **Acceptance Criterion 1 (Success)**:
 
 Given that the text is successfully extracted. When the user wants to identify the language of the text. Then ensure the language is identified properly.
@@ -168,7 +170,8 @@ Given that the extracted text only contains numbers and symbols. When the user w
 **Card**- 
 As a user, I need to be able to translate any text into my native language. So that I know the meaning of the text.
 
-**Confirmation**-	
+**Confirmation**
+	
 **Acceptance Criterion 1 (Success):**
 Given that the text is extracted successfully. When the user wants to translate any text. Then ensure the text is translated correctly.
 
@@ -186,6 +189,7 @@ Given that the extracted text only contains numbers and symbols. When the user w
 As a user, I need to be able to check the grammar and spelling of the translated text. So that I know the translated text is grammatically correct.
 
 **Confirmation**
+
 **Acceptance Criterion 1 (Success)**:
 
 Given that the text is translated correctly. When the user wants to check the grammar and spelling. Then ensure the text is grammatically correct.
@@ -201,6 +205,7 @@ Given that the text is grammatically incorrect. When the user wants to check the
 As a user, I need to be able to save both original(extracted) and translated text. So that I can use them for future reference.
 
 **Confirmation**
+
 **Acceptance Criterion 1 (Success)**:
 
 Given that the text is extracted, translated and the user permitted to access the phone’s storage. When the user wants to save the original(extracted) and translated text. Then ensure that both texts are saved as a “.txt” document.
@@ -217,6 +222,7 @@ Given that no text is extracted, translated and the user did not permit to acces
 As a user, I need to be able to convert any text to speech. So that I can converse with foreign people.
 
 **Confirmation**
+
 **Acceptance Criterion 1 (Success)**:
 
 Given that a text is given as an input. When the user wants to convert any text to speech. Then ensure the text is converted from text to speech for the desired language.
@@ -232,6 +238,7 @@ Given that no text is given as an input. When the user wants to convert any text
 As a user, I need to be able to convert any speech to text. So that I can converse with foreign people.
 
 **Confirmation**
+
 **Acceptance Criterion 1 (Success)**:
 
 Given that a speech is given as an input. When the user wants to convert any speech to text. Then ensure the speech is converted from speech to text for the desired language.
@@ -247,6 +254,7 @@ Given that no speech is given as an input. When the user wants to convert any sp
 As a user, I need to be able to use the application in any language. So that I can use the application in my native tongue.
 
 **Confirmation**
+
 **Acceptance Criterion 1 (Success)**:
 
 Given that the application supports a language. When the user wants to use the application in any language. Then ensure every button and text is converted to that particular language.
