@@ -11,7 +11,7 @@
 
 Decisions
 =========
-* Java Programming Language in selected for the project.
+* Java Programming Language is selected for the project.
 
 ***
 
