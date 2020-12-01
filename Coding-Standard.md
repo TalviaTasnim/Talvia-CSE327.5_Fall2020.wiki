@@ -1,6 +1,6 @@
 # Coding Standard-JAVA
 
-### Prepared by: Talvia Tasnim Prantee(TT), Rubaida Ferdous(RF)
+### Prepared by: Talvia Tasnim Prante(TT), Rubaida Ferdous(RF)
 
 ### Naming Conventions
 
