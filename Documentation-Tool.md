@@ -1,4 +1,5 @@
 # Documentation Tool: JavaDocs
+# Prepared by: Safayat Reza Anan(SA), Md. Azizul Hossain(MAH)
 ## Installation Process:
 ### Install JavaDocs Plugin
 1.	Press shift twice and go to Plugins
