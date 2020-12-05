@@ -1,4 +1,4 @@
-Meeting Agenda
+
 
 Date/Location: 05-December-2020 at 08:00 PM in Google Meet
 
