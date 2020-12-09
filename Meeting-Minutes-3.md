@@ -1,10 +1,10 @@
-Date/Location: 08.12.2020, Google Meet
+**Date/Location: 08.12.2020, Google Meet**
 
-Attendees: Talvia Tasnim Prante (TT), Safayat Reza Anan (SA), Md. Azizul Hossain (MAH), Rubaida Ferdous (RF)
+**Attendees: Talvia Tasnim Prante (TT), Safayat Reza Anan (SA), Md. Azizul Hossain (MAH), Rubaida Ferdous (RF)**
 
-Start Time: 8.30 PM
+**Start Time: 8.30 PM**
 
-End Time: 9:10 PM
+**End Time: 9:10 PM**
 
 ***
 
