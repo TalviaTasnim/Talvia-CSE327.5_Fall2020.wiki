@@ -12,12 +12,12 @@
 ## Actions
 
 
-1. Detailed Use Case Diagram Documentation. 
+1. Detailed Use Case Diagram Details. 
 2. Drawing Use Case Diagram. 
 
 		
 
 | __Actions__              | __Allocated Team Member(s)__ | __Deadline__ |
 |--------------------------|------------------------------|--------------|
-| Use Case Diagram Documentation | TT, MAH                      | 12/12/2020   |
+| Use Case Diagram Details | TT, MAH                      | 12/12/2020   |
 | Drawing Use Case Diagram       | SA, RF                      | 12/12/2020   |
