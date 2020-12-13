@@ -189,14 +189,12 @@
 
 **Scenario:**
 
-1.	Initially user has to put input in English.
-2.	User can then choose any language to convert the written text message. 
-3.	User has to select the button ‘convert to different language’ to convert preferable language. 
-4.	User can also translate the whole app page into preferable language and then enter any input.
+1.	The app is by default in English. 
+2.	User can use the app in any language.
 
 **Exception:**
 
-1.	There might be some technical problems and user might not be able to see converted text messages.
+1.	There might be some technical problems and user might not be able to see converted text/button.
 2.	Also the text message might not show up due to technical problems. 
 
 **Pre-condition:**
@@ -205,7 +203,7 @@
 2.	Users are familiar with web browsing and can interact with website.
 
 **Post-condition:**
-1.	Successful: User can save the original text with translated text.
-2.	Unsuccessful: User can’t get the result.
+1.	Successful: User can use the app in any language.
+2.	Unsuccessful: User can not use the app in different language.
 3.	Exception: Stay in the same page if possible.
 
