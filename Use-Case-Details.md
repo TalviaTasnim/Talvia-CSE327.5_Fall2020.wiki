@@ -10,7 +10,7 @@
 
 ***
 
-# USE CASE DETALS
+# USE CASE DETAILS
 
 ## Title: Extract texts from any image containing texts
 
