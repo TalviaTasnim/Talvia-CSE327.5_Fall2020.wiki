@@ -4,7 +4,7 @@ Date/Location: 03-01-2021, Google Meet
 # Information Updates/Reminders
 =============================
 
-* We have to finish our project within 15 January 2021 
+* We have to finish our project within 15 January 2021.
 
 # Decisions Needed
 =============================
@@ -14,4 +14,4 @@ Date/Location: 03-01-2021, Google Meet
 # General Items
 =============================
 
-* Each member should start working on coding for selected functions
+* Each member should start working on coding for selected functions.
