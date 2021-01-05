@@ -54,17 +54,6 @@ import java.awt.Frame;
 
 import java.io.InputStream;
 
-### Comments
-
-single line comments
-
-**Example**:
-
-int a; // acceleration of the car
-
-// all names that should be searched
-
-String[] names;
 
 ### Conditions
 
