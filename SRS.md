@@ -201,21 +201,20 @@ Given that the text is translated correctly. When the user wants to check the gr
 
 Given that the text is grammatically incorrect. When the user wants to check the grammar and spelling. Then ensure to suggest a grammatically correct form of the text.
 
-## Feature #5 Save the original(extracted) and translated text
-
+## Feature #5 Save typed text/history
 
 **Card**- 
-As a user, I need to be able to save both original(extracted) and translated text. So that I can use them for future reference.
+As a user, I need to be able to save typed text/ user history. So that I can use them for future reference.
 
 **Confirmation**
 
 **Acceptance Criterion 1 (Success)**:
 
-Given that the text is extracted, translated and the user permitted to access the phone’s storage. When the user wants to save the original(extracted) and translated text. Then ensure that both texts are saved as a “.txt” document.
+Given that the text is stored, translated and the user permitted to access the phone’s storage. When the user wants to see the history. Then ensure that texts are saved as a “.txt” document.
 
 **Acceptance Criterion 2 (Failure)**:
 
-Given that no text is extracted, translated and the user did not permit to access the phone’s storage. When the user wants to save the original(extracted) and translated text. Then ensure the “Nothing to save” message is displayed.
+Given that no text is extracted, translated and the user did not permit to access the phone’s storage. When the user wants to see the history. Then ensure the “Nothing to see” message is displayed.
 
 ## Feature #6 Text to Speech (TTS)	
 
