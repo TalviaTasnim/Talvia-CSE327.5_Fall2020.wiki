@@ -112,13 +112,13 @@
 3.	Exception: Stay in the same page if possible.
 
 
-## Title: Store the original text with translated text
+## Title: Store typed texts/ history 
 
 **Actor:** User
 
 **Scenario:**
 
-1.	User has to answer some questions in "YES/NO" format regarding storing original text with translated text.
+1.	This function is automatic and user will not be given any options.
 
 **Exception:**
 
