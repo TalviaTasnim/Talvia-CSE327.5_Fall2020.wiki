@@ -160,7 +160,7 @@ Given that the text is successfully extracted. When the user wants to identify t
 
 **Acceptance Criterion 2 (Success)**:
 
-Given that the extracted text contains numbers and symbols. When the user wants to identify the language of the text. Then ensure the language is identified properly for them text-only.
+Given that the extracted text contains numbers and symbols. When the user wants to identify the language of the text. Then ensure the language is identified properly for the text-only.
 
 **Acceptance Criterion 3 (Failure)**:
 
