@@ -122,7 +122,7 @@
 
 **Exception:**
 
-1.	There might be some technical problems and user might not be able to save the original text with translated text.
+1.	There might be some technical problems and user might not be able to save the original saved text.
 
 **Pre-condition:**
 
