@@ -118,7 +118,7 @@
 
 **Scenario:**
 
-1.	This function is automatic and user will not be given any options.
+1.	This function is automatic and user will  be given option to save the typed/original text.
 
 **Exception:**
 
@@ -131,7 +131,7 @@
 
 **Post-condition:**
 
-1.	Successful: User can save the original text with translated text.
+1.	Successful: User can save the original text.
 2.	Unsuccessful: User can’t get the result.
 3.	Exception: Stay in the same page if possible.
 
