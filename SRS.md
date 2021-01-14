@@ -214,7 +214,7 @@ Given that the text is stored, translated and the user permitted to access the p
 
 **Acceptance Criterion 2 (Failure)**:
 
-Given that no text is extracted, translated and the user did not permit to access the phone’s storage. When the user wants to see the history. 
+Given that no text is extracted and the user did not permit to access the phone’s storage. When the user wants to see the history. 
 
 ## Feature #6 Text to Speech (TTS)	
 
