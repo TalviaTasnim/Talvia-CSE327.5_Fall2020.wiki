@@ -210,11 +210,11 @@ As a user, I need to be able to save typed text/ user history. So that I can use
 
 **Acceptance Criterion 1 (Success)**:
 
-Given that the text is stored, translated and the user permitted to access the phone’s storage. When the user wants to see the history. Then ensure that texts are saved as a “.txt” document.
+Given that the text is stored, translated and the user permitted to access the phone. When the user wants to see the history. 
 
 **Acceptance Criterion 2 (Failure)**:
 
-Given that no text is extracted, translated and the user did not permit to access the phone’s storage. When the user wants to see the history. Then ensure the “Nothing to see” message is displayed.
+Given that no text is extracted, translated and the user did not permit to access the phone’s storage. When the user wants to see the history. 
 
 ## Feature #6 Text to Speech (TTS)	
 
