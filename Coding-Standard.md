@@ -111,6 +111,10 @@ Because exceptions should be classes, the class naming convention applies here. 
 ### Indentation
 Use 4 spaces per indentation level.
 
+On windows- CLT + ALT + L
+
+On Mac- CMD + Option + L
+
 **Example**:
 
 if (this_is_one_thing and
